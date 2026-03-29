@@ -14,7 +14,7 @@ const Home = () => {
       }}
     >
       <div className="hero-left">
-        <div className="hero-box">
+        <div className="hero-box" data-aos="zoom-in">
           <p className="p">Boost Your Brain!</p>
           <h1 className="h1">Dyslexia Game On!</h1>
           <p className="p">Explore Our New Quests Online!</p>

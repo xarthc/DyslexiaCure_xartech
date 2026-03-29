@@ -65,35 +65,35 @@ import img3 from "../assets/ourservice3.png";
 function Services() {
   return (
     <section className="services" id="services">
-      <h1 className="title">OUR SERVICES</h1>
+      <h1 className="title" data-aos="zoom-in">OUR SERVICES</h1>
 
       <div className="services-container">
 
         {/* TEXT SECTION */}
         <div className="services-text">
 
-          <div className="service">
+          <div className="service" data-aos="zoom-in" data-aos-delay="80">
             <h3>Interactive Learning Games 🎮</h3>
             <p>
              Dive into our collection of fun, interactive games specifically designed to help dyslexic individuals strengthen their reading, writing, and comprehension skills. Each game is crafted to turn learning into an adventure, encouraging creativity and confidence while tackling everyday challenges!
             </p>
           </div>
 
-          <div className="service">
+          <div className="service" data-aos="zoom-in" data-aos-delay="120">
             <h3>Therapist Integration Underway 🧠</h3>
             <p>
               We’re excited to announce that we are currently implementing a network of experienced therapists on Dyslexis! You’ll soon be able to connect with professionals who specialize in dyslexia and neurodivergent support, offering personalized strategies and emotional guidance. In the near future, we’ll also enable direct meeting scheduling through the website, making it easier to fix appointments and manage sessions online. Stay tuned!
             </p>
           </div>
 
-          <div className="service">
+          <div className="service" data-aos="zoom-in" data-aos-delay="160">
             <h3>Community Connect 🤝</h3>
             <p>
               Join a supportive and inclusive community where you can share experiences, tips, and encouragement. We believe in the power of connection, and our Community Connect platform is the perfect place to feel heard, understood, and uplifted.
             </p>
           </div>
 
-          <div className="service">
+          <div className="service" data-aos="zoom-in" data-aos-delay="200">
             <h3>Resource Hub 📚</h3>
             <p>
               Explore our treasure trove of resources that simplify complex topics related to dyslexia. From quick tips and guides to tools that aid learning, our Resource Hub is a one-stop shop for all things dyslexia—made for parents, teachers, and dyslexic individuals alike.
@@ -103,14 +103,14 @@ function Services() {
         </div>
 
         {/* IMAGES SECTION */}
-        <div className="services-images">
+        <div className="services-images" data-aos="zoom-in" data-aos-delay="120">
           <img src={img1} alt="learning" />
           <img src={img2} alt="letters" />
           <img src={img3} alt="reading" />
         </div>
 
         {/* YOUTUBE VIDEOS SECTION */}
-        <div className="services-videos">
+        <div className="services-videos" data-aos="zoom-in" data-aos-delay="160">
           <h2 className="video-title">Watch And Learn About Dyslexia</h2>
 
           <div className="video-grid">

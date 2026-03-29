@@ -99,7 +99,7 @@ function Products() {
 
   return (
     <div className="products-page">
-      <div className="products-header">
+      <div className="products-header" data-aos="zoom-in">
         <div>
           <h1>Our Products</h1>
           <p className="products-subtitle">
@@ -114,7 +114,12 @@ function Products() {
       {/* Products Grid */}
       <div className="products-grid">
         {PRODUCTS.map((product) => (
-          <div key={product.id} className="product-card">
+          <div
+            key={product.id}
+            className="product-card"
+            data-aos="zoom-in"
+            data-aos-delay={80 + product.id * 30}
+          >
             <div className="product-image">
               <img src={product.image} alt={product.name} />
             </div>

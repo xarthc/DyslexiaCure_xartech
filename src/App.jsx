@@ -1,4 +1,6 @@
+import { useEffect } from "react";
 import { Routes, Route } from "react-router-dom";
+import AOS from "aos";
 import { AuthProvider } from "./context/AuthContext";
 
 import Navbar from "./components/Navbar";
@@ -54,11 +56,11 @@ function MainPage() {
 
   {/* FAQ SECTION */}
   <div className="faq-section">
-    <h1 className="faq-title">FAQs</h1>
+    <h1 className="faq-title" data-aos="zoom-in">FAQs</h1>
 
     <div className="faq-container">
 
-      <div className="faq-item">
+      <div className="faq-item" data-aos="zoom-in" data-aos-delay="80">
         <h3>1. What is Dyslexis, and how can it help my child with dyslexia?</h3>
         <p>
           Dyslexis is an interactive platform designed to support children
@@ -68,7 +70,7 @@ function MainPage() {
         </p>
       </div>
 
-      <div className="faq-item">
+      <div className="faq-item" data-aos="zoom-in" data-aos-delay="120">
         <h3>2. What types of games are available on Dyslexis?</h3>
         <p>
           Dyslexis offers games aimed at improving pattern recognition,
@@ -77,7 +79,7 @@ function MainPage() {
         </p>
       </div>
 
-      <div className="faq-item">
+      <div className="faq-item" data-aos="zoom-in" data-aos-delay="160">
         <h3>3. How do the games improve reading and writing skills?</h3>
         <p>
           The games are based on research in dyslexia and cognitive
@@ -86,7 +88,7 @@ function MainPage() {
         </p>
       </div>
 
-      <div className="faq-item">
+      <div className="faq-item" data-aos="zoom-in" data-aos-delay="200">
         <h3>4. Is Dyslexis suitable for all children with dyslexia?</h3>
         <p>
           Yes, Dyslexis adapts to different skill levels and provides a
@@ -94,7 +96,7 @@ function MainPage() {
         </p>
       </div>
 
-      <div className="faq-item">
+      <div className="faq-item" data-aos="zoom-in" data-aos-delay="240">
         <h3>5. How can parents use Dyslexis to support learning?</h3>
         <p>
           Parents can use Dyslexis as a supplementary learning tool at home.
@@ -102,7 +104,7 @@ function MainPage() {
         </p>
       </div>
 
-      <div className="faq-item">
+      <div className="faq-item" data-aos="zoom-in" data-aos-delay="280">
         <h3>6. Does Dyslexis offer professional support?</h3>
         <p>
           Yes, we connect families with professional therapists and specialists
@@ -124,6 +126,15 @@ function MainPage() {
 /* ================= ROUTES ================= */
 
 function App() {
+  useEffect(() => {
+    AOS.init({
+      duration: 700,
+      easing: "ease-out-cubic",
+      once: true,
+      offset: 60,
+    });
+  }, []);
+
   return (
     <AuthProvider>
       <Routes>

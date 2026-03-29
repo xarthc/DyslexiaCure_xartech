@@ -40,16 +40,16 @@ const Prediction = () => {
 
   return (
     <div className="page-wrapper">
-      <h1 className="main-title">Prediction for Dyslexia</h1>
+      <h1 className="main-title" data-aos="zoom-in">Prediction for Dyslexia</h1>
 
       <div className="two-column-layout">
 
         {/* LEFT COLUMN - QUIZ (UNCHANGED) */}
-        <div className="quiz-column">
+        <div className="quiz-column" data-aos="zoom-in" data-aos-delay="80">
           <h2>Dyslexia Prediction Quiz</h2>
 
           {questions.map((q, i) => (
-            <div key={i} className="question-card">
+            <div key={i} className="question-card" data-aos="zoom-in" data-aos-delay={120 + i * 30}>
               <p>{q}</p>
 
               <div className="options">
@@ -80,7 +80,7 @@ const Prediction = () => {
         </div>
 
         {/* RIGHT COLUMN - UPDATED UI */}
-        <div className="image-column">
+        <div className="image-column" data-aos="zoom-in" data-aos-delay="140">
 
           <h2 className="image-heading">
             Dyslexia Prediction by Image

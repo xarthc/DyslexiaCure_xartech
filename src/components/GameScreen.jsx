@@ -10,7 +10,7 @@ function GameScreen() {
 
   if (!game) {
     return (
-      <div className="game-screen">
+      <div className="game-screen" data-aos="zoom-in">
         <button className="back-btn" onClick={() => navigate("/games")}>
           ← Back
         </button>
@@ -26,10 +26,10 @@ function GameScreen() {
           ← Back
         </button>
 
-        <h1>{game.title}</h1>
+        <h1 data-aos="zoom-in">{game.title}</h1>
       </div>
 
-      <div className="game-area">
+      <div className="game-area" data-aos="zoom-in" data-aos-delay="80">
         <iframe
           src={game.url}
           className="game-iframe"

@@ -25,7 +25,7 @@ function Games() {
 
   return (
     <div className="games-page">
-      <div className="games-header">
+      <div className="games-header" data-aos="zoom-in">
         <button
         className="home-btn"
         onClick={() => navigate("/")}
@@ -43,6 +43,8 @@ function Games() {
           <div
             key={game.id}
             className="game-card"
+            data-aos="zoom-in"
+            data-aos-delay={80 + game.id * 30}
             onClick={() => navigate(`/games/${game.id}`)}
           >
             {/* 🔥 TITLE ABOVE IMAGE */}

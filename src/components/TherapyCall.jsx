@@ -190,15 +190,15 @@ function TherapyCall() {
       
 
       <div className="right-side">
-        <h2 className="heading">Connect With Therapist</h2>
+        <h2 className="heading" data-aos="zoom-in">Connect With Therapist</h2>
 
         <div className="video-section">
-          <div className="video-box">
+          <div className="video-box" data-aos="zoom-in" data-aos-delay="80">
             <video ref={myVideo} autoPlay muted playsInline />
             <span>You</span>
           </div>
 
-          <div className="video-box">
+          <div className="video-box" data-aos="zoom-in" data-aos-delay="120">
             <video ref={remoteVideo} autoPlay playsInline />
             <span>Therapist</span>
           </div>

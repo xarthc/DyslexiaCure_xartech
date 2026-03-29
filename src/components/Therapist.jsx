@@ -114,12 +114,17 @@ const Therapist = () => {
       //   backgroundPosition: "center",
       // }}
     >
-      <h1>Meet Our Therapists</h1>
+      <h1 data-aos="zoom-in">Meet Our Therapists</h1>
 
       {/* Therapist Cards */}
       <div className="therapist-cards">
         {therapists.map((t, index) => (
-          <div className="card" key={index}>
+          <div
+            className="card"
+            key={index}
+            data-aos="zoom-in"
+            data-aos-delay={80 + index * 40}
+          >
             <img src={t.img} alt={t.name} />
             <p>
               {t.name}
@@ -138,7 +143,7 @@ const Therapist = () => {
           className="contact-image"
         />
 
-        <div className="form-container">
+        <div className="form-container" data-aos="zoom-in" data-aos-delay="120">
           <h3>Contact Form</h3>
           <form onSubmit={handleSubmit}>
             <input

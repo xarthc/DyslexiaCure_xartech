@@ -23,11 +23,11 @@ const About = () => {
 
   return (
     <section className="about-section" ref={aboutRef} id="about">
-      <h1 className="about-heading">ABOUT US</h1>
+      <h1 className="about-heading" data-aos="zoom-in">ABOUT US</h1>
 
       <div className="about-content">
         {/* Images */}
-        <div className="about-image-area">
+        <div className="about-image-area" data-aos="zoom-in" data-aos-delay="80">
           <img
             src={aboutImg1}
             alt="Dyslexia concept"
@@ -41,7 +41,7 @@ const About = () => {
         </div>
 
         {/* Text */}
-        <div className="about-text">
+        <div className="about-text" data-aos="zoom-in" data-aos-delay="140">
           <p>
             Welcome to Dyslexis! 🎉 We believe dyslexia is not a limitation but a
             different way of thinking.
